@@ -1,0 +1,27 @@
+id_transaction,date,libelle,beneficiaire,montant,categorie
+DEP-001,2026-10-01,Loyer bureaux Casablanca,Immobilière Anfa SARL,30000.00,
+DEP-002,2026-10-03,Achat papeterie,Maroc Bureau Plus SARL,1250.00,Fournitures de bureau
+DEP-003,2026-10-06,Abonnement logiciel comptable,SoftCompta SARL,2400.00,Informatique & logiciels
+DEP-004,2026-10-07,Carburant véhicules de livraison,Station Afriquia (fictif),2150.00,Transport & carburant
+DEP-005,2026-10-09,Campagne publicité Facebook,Meta Ads (fictif),6800.00,
+DEP-006,2026-10-12,Billet train Casablanca-Rabat,ONCF (fictif),180.00,Déplacements & missions
+DEP-007,2026-10-14,Impression flyers salon,Imprimerie Atlas (fictif),3900.00,Marketing & communication
+DEP-008,2026-10-16,Péage autoroute,ADM (fictif),430.00,
+DEP-009,2026-10-20,Hôtel mission Tanger,Hôtel Ibis Tanger (fictif),1650.00,Déplacements & missions
+DEP-010,2026-10-22,Location stand salon professionnel,Foire de Casablanca (fictif),3900.00,Marketing & communication
+DEP-011,2026-10-27,Carburant véhicules de livraison,Station Afriquia (fictif),3000.00,Transport & carburant
+DEP-012,2026-10-29,Toner imprimante,Maroc Bureau Plus SARL,780.00,
+DEP-013,2026-10-30,Licence antivirus,CyberSecure SARL (fictif),1200.00,Informatique & logiciels
+DEP-014,2026-11-02,Loyer bureaux Casablanca,Immobilière Anfa SARL,30000.00,Loyer
+DEP-015,2026-11-04,Achat ordinateurs portables,InfoMaroc Distribution (fictif),9800.00,
+DEP-016,2026-11-05,Carburant véhicules de livraison,Station Afriquia (fictif),2300.00,Transport & carburant
+DEP-017,2026-11-07,Billet avion Casablanca-Dakhla,Royal Air Maroc (fictif),3450.00,
+DEP-018,2026-11-10,Achat papeterie,Maroc Bureau Plus SARL,920.00,Fournitures de bureau
+DEP-019,2026-11-10,Achat papeterie,Maroc Bureau Plus SARL,920.00,Fournitures de bureau
+DEP-020,2026-11-12,Hôtel mission Dakhla,Hôtel Dakhla Club (fictif),2600.00,Déplacements & missions
+DEP-021,2026-11-14,Abonnement logiciel comptable,SoftCompta SARL,2400.00,Informatique & logiciels
+DEP-022,2026-11-17,Publicité Google Ads,Google Ads (fictif),4200.00,
+DEP-023,2026-11-19,Avoir retour papeterie,Maroc Bureau Plus SARL,-350.00,Fournitures de bureau
+DEP-024,2026-11-21,Taxi mission client,Careem (fictif),240.00,
+DEP-025,2026-11-25,Écran et clavier,InfoMaroc Distribution (fictif),1250.00,Informatique & logiciels
+DEP-026,2026-11-27,Péage autoroute,ADM (fictif),380.00,Transport & carburant
